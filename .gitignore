@@ -1,0 +1,15 @@
+# Local user state (contains your personal project IDs and conversation titles)
+color_map.json
+backups/
+.last_run.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.tmp
