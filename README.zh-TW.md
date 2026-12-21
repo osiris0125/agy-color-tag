@@ -13,6 +13,7 @@ Antigravity 側邊欄的每個專案預設長得一模一樣。`agy-color-tag` �
 - **零侵入、不改主程式**：不修改 Electron ASAR、執行檔或 `~/.gemini/config/config.json`。
 - **更新不失效**：只寫入官方對話標題欄位（`annotations.title`）。
 - **零外部套件**：僅需 Python 3.9+ 標準函式庫。
+- **新對話自動補色**：內建輕量常駐外掛規則（`rules/AGENTS.md`），每次開啟新對話第 1 回合會靜默執行 `tag --no-backup --quiet` 自動補齊色點（包含排程產生的新對話）。
 - **安全可還原**：支援 `--dry-run` 預覽、寫入前自動備份、一行指令 `revert` 還原。
 - **新專案自動配對色點**：遇到尚未登錄的 `projectId`，自動從色盤挑選下一個未使用色點並持久化記錄。
 

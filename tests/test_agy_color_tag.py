@@ -146,9 +146,9 @@ class TestAgyColorTag(unittest.TestCase):
                     backups = list(backup_dir.glob("titles_*.json"))
                     self.assertEqual(len(backups), 1)
 
-                    # Re-running is idempotent (0 new updates)
+                    # Re-running is idempotent (0 new updates) and --quiet returns cleanly
                     srv.updates.clear()
-                    rc = act.main(["--config", str(cfg_path), "tag", "--backup-dir", str(backup_dir)])
+                    rc = act.main(["--config", str(cfg_path), "tag", "--backup-dir", str(backup_dir), "--quiet"])
                     self.assertEqual(rc, 0)
                     self.assertEqual(srv.updates, [])
 

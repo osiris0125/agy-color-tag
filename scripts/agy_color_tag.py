@@ -327,6 +327,13 @@ def cmd_tag(args: argparse.Namespace) -> int:
     if config_changed:
         save_json_atomic(config_path, config)
 
+    if args.quiet:
+        if updated:
+            print(f"COLOR_TAGGED={len(updated)}")
+        if errors:
+            print(f"COLOR_TAG_ERRORS={len(errors)}", file=sys.stderr)
+        return 1 if errors else 0
+
     if args.json:
         print(
             json.dumps(
@@ -450,6 +457,7 @@ def build_parser() -> argparse.ArgumentParser:
     p_tag.add_argument("--dry-run", action="store_true", help="Preview changes without modifying titles")
     p_tag.add_argument("--no-backup", action="store_true", help="Skip creating a pre-update backup snapshot")
     p_tag.add_argument("--backup-dir", default=str(DEFAULT_BACKUP_DIR), help=f"Backup directory (default: {DEFAULT_BACKUP_DIR})")
+    p_tag.add_argument("--quiet", action="store_true", help="Compact output (silent when nothing changed)")
     p_tag.add_argument("--json", action="store_true", help="Emit JSON output")
     p_tag.set_defaults(func=cmd_tag)
 

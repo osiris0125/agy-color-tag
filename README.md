@@ -13,6 +13,7 @@ Every project in the Antigravity sidebar looks identical by default. `agy-color-
 - **Zero app modification** — never patches Electron ASAR bundles, binaries, or `~/.gemini/config/config.json`.
 - **Survives app updates** — uses official conversation title annotations.
 - **Zero dependencies** — pure Python 3.9+ standard library.
+- **Auto-tags new conversations** — bundles a lightweight always-on plugin rule (`rules/AGENTS.md`) that silently runs `tag --no-backup --quiet` once on each new conversation's first turn.
 - **Safe & reversible** — `--dry-run` preview, automatic timestamped backups before writes, and one-command `revert`.
 - **Auto-assigns new projects** — unknown `projectId`s automatically get the next unused emoji from your customizable palette.
 
