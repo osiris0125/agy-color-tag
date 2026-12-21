@@ -102,6 +102,19 @@ See [config.example.json](./config.example.json) for the schema:
 }
 ```
 
+### Customizing Icons & Semantic Mapping
+
+You are not limited to colored circles (`🟣 🟢 🔵 …`) — **any Unicode emoji works** (`🤖 🏢 👥 🌐 💡 🔄`, geometric squares `🟪 🟩 🟦`, animals, etc.).
+
+There are 3 ways to change icons:
+1. **Ask your agent** — e.g., *"Assign semantic emojis based on what each project is about and recolor everything."*
+2. **Edit `color_map.json` directly** — change the emoji values under `"projects"`, add human-readable names under `"labels"`, then run:
+   ```bash
+   python -X utf8 scripts/agy_color_tag.py tag --recolor
+   ```
+   > **Tip:** Keep old emojis inside `"palette"` when switching sets so `--recolor` strips the previous prefix cleanly instead of stacking two emojis. Add `--include-archived` if you also want pinned or archived conversations updated.
+3. **Rename a single conversation** via the sidebar `⋮ → Rename` menu.
+
 ### CLI Options
 
 - `--config <path>` — path to `color_map.json` (defaults to `<repo>/color_map.json`)
@@ -129,6 +142,10 @@ python -m unittest discover -s tests -v
 - Zero external network calls (communicates strictly with your local `ANTIGRAVITY_LS_ADDRESS`).
 - Zero telemetry, zero third-party packages.
 - Local `color_map.json` and `backups/` are excluded in `.gitignore`.
+
+## Companion Project
+
+- **[agy-token-guard](https://github.com/osiris0125/agy-token-guard)** — Zero-token context budget monitor, inline per-turn token stats, and floating Windows HUD for Antigravity.
 
 ## License
 

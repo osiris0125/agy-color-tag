@@ -73,6 +73,21 @@ python -X utf8 scripts/agy_color_tag.py revert --backup "backups/titles_20261221
 
 ---
 
+## 自訂圖示與語意自動配對
+
+不只能用彩色圓圈（`🟣 🟢 🔵 …`），**任何 Unicode Emoji 都能當專案前綴**（例如 `🤖 🏢 👥 🌐 💡 🔄`、方形色塊 `🟪 🟩 🟦` 等）。
+
+有 3 種修改方式：
+1. **直接叫代理分配**：「依照每個專案大概在做什麼幫我分配語意圖示並全部重標」。
+2. **自己編輯 `color_map.json`**：修改 `projects` 的 Emoji（也可在 `labels` 加上中文專案備註），再執行：
+   ```bash
+   python -X utf8 scripts/agy_color_tag.py tag --recolor
+   ```
+   > **小提醒**：整批換圖示時，記得先把**舊圖示留在 `palette` 陣列裡**，`--recolor` 才能自動清掉舊前綴、不會疊成兩個圖示。若想連同釘選／封存的舊對話一起更新，加上 `--include-archived` 即可。
+3. **單則手動改名**：在左側欄滑鼠移到對話上點 `⋮ → Rename`。
+
+---
+
 ## 測試
 
 內建本機 Mock HTTP 伺服器單元測試，不需啟動真實 Antigravity 即可執行：
@@ -80,6 +95,10 @@ python -X utf8 scripts/agy_color_tag.py revert --backup "backups/titles_20261221
 ```bash
 python -m unittest discover -s tests -v
 ```
+
+## 相關專案
+
+- **[agy-token-guard](https://github.com/osiris0125/agy-token-guard)** — 0 額外 Token 的 Antigravity 對話長度與配額守門員（內嵌統計＋右下角懸浮 HUD）。
 
 ## 隱私與授權
 
