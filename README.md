@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="agy-color-tag banner" width="100%" />
+</p>
+
 # agy-color-tag
 
 **Zero-invasion color emoji prefix tagger for Google Antigravity sidebar conversations.**

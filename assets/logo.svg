@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="agy-color-tag logo">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B2623"/>
+      <stop offset="100%" stop-color="#1C1917"/>
+    </linearGradient>
+    <filter id="dotShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="4" stdDeviation="4" flood-color="#000000" flood-opacity="0.32"/>
+    </filter>
+  </defs>
+
+  <!-- 10% safe outer margin -->
+  <rect x="24" y="24" width="208" height="208" rx="46" fill="url(#cardBg)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="3"/>
+
+  <!-- Subtle sidebar row bars -->
+  <g fill="#FFFFFF" fill-opacity="0.16">
+    <rect x="108" y="66" width="88" height="14" rx="7"/>
+    <rect x="108" y="106" width="74" height="14" rx="7"/>
+    <rect x="108" y="146" width="92" height="14" rx="7"/>
+    <rect x="108" y="186" width="62" height="14" rx="7"/>
+  </g>
+
+  <!-- High-contrast color tag dots -->
+  <g filter="url(#dotShadow)">
+    <circle cx="76" cy="73" r="15" fill="#A855F7"/>
+    <circle cx="76" cy="113" r="15" fill="#22C55E"/>
+    <circle cx="76" cy="153" r="15" fill="#3B82F6"/>
+    <circle cx="76" cy="193" r="15" fill="#F97316"/>
+  </g>
+</svg>

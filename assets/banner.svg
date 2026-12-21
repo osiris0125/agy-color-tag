@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="agy-color-tag banner">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1B18"/>
+      <stop offset="55%" stop-color="#26221E"/>
+      <stop offset="100%" stop-color="#191614"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="78%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="22%" cy="82%" r="42%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="softShadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#000000" flood-opacity="0.4"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#glowA)"/>
+  <rect width="1200" height="420" rx="28" fill="url(#glowB)"/>
+  <rect x="1.5" y="1.5" width="1197" height="417" rx="27" fill="none" stroke="#FFFFFF" stroke-opacity="0.1" stroke-width="2"/>
+
+  <!-- Left brand copy -->
+  <g transform="translate(76, 108)">
+    <!-- Palette dot row -->
+    <g>
+      <circle cx="10" cy="10" r="8" fill="#A855F7"/>
+      <circle cx="34" cy="10" r="8" fill="#22C55E"/>
+      <circle cx="58" cy="10" r="8" fill="#3B82F6"/>
+      <circle cx="82" cy="10" r="8" fill="#F97316"/>
+      <circle cx="106" cy="10" r="8" fill="#EAB308"/>
+      <circle cx="130" cy="10" r="8" fill="#EF4444"/>
+    </g>
+
+    <text x="0" y="78" fill="#F7F3EA" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="56" font-weight="750" letter-spacing="-1.2">agy-color-tag</text>
+    <text x="0" y="124" fill="#CFC7BC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="400">Zero-invasion color emoji prefixes for</text>
+    <text x="0" y="156" fill="#CFC7BC" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="22" font-weight="400">Google Antigravity sidebar conversations</text>
+
+    <!-- Feature badges -->
+    <g transform="translate(0, 192)" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="14" font-weight="600">
+      <rect x="0" y="0" width="138" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="69" y="21" text-anchor="middle" fill="#EAE4DB">Pure Python Stdlib</text>
+
+      <rect x="150" y="0" width="130" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="215" y="21" text-anchor="middle" fill="#EAE4DB">Official Local API</text>
+
+      <rect x="292" y="0" width="144" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.14"/>
+      <text x="364" y="21" text-anchor="middle" fill="#EAE4DB">Backup &amp; Revert</text>
+    </g>
+  </g>
+
+  <!-- Right illustrative before/after sidebar cards (title emoji dots only) -->
+  <g transform="translate(650, 62)" filter="url(#softShadow)" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif">
+    <!-- BEFORE card -->
+    <rect x="0" y="28" width="215" height="246" rx="18" fill="#171412" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="22" y="58" fill="#8C8378" font-size="12" font-weight="700" letter-spacing="1.2">BEFORE</text>
+    <g fill="#B8B0A6" font-size="13">
+      <rect x="22" y="76" width="171" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04"/>
+      <text x="34" y="95">API Refactor</text>
+      <rect x="22" y="112" width="171" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04"/>
+      <text x="34" y="131">Landing Page UI</text>
+      <rect x="22" y="148" width="171" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04"/>
+      <text x="34" y="167">Weekly Sync Bot</text>
+      <rect x="22" y="184" width="171" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04"/>
+      <text x="34" y="203">User Research</text>
+      <rect x="22" y="220" width="171" height="28" rx="8" fill="#FFFFFF" fill-opacity="0.04"/>
+      <text x="34" y="239">DB Migration</text>
+    </g>
+
+    <!-- Arrow -->
+    <path d="M227 151 L255 151 M246 142 L256 151 L246 160" fill="none" stroke="#EAE4DB" stroke-opacity="0.7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- AFTER card -->
+    <rect x="268" y="14" width="222" height="274" rx="18" fill="#211E1B" stroke="#FFFFFF" stroke-opacity="0.22"/>
+    <text x="290" y="44" fill="#CFC7BC" font-size="12" font-weight="700" letter-spacing="1.2">AFTER (EMOJI PREFIX)</text>
+    <g font-size="13" fill="#F7F3EA" font-weight="500">
+      <rect x="288" y="62" width="182" height="32" rx="9" fill="#FFFFFF" fill-opacity="0.04"/>
+      <circle cx="305" cy="78" r="6" fill="#22C55E"/>
+      <text x="320" y="83">API Refactor</text>
+
+      <rect x="288" y="102" width="182" height="32" rx="9" fill="#FFFFFF" fill-opacity="0.04"/>
+      <circle cx="305" cy="118" r="6" fill="#A855F7"/>
+      <text x="320" y="123">Landing Page UI</text>
+
+      <rect x="288" y="142" width="182" height="32" rx="9" fill="#FFFFFF" fill-opacity="0.04"/>
+      <circle cx="305" cy="158" r="6" fill="#EF4444"/>
+      <text x="320" y="163">Weekly Sync Bot</text>
+
+      <rect x="288" y="182" width="182" height="32" rx="9" fill="#FFFFFF" fill-opacity="0.04"/>
+      <circle cx="305" cy="198" r="6" fill="#3B82F6"/>
+      <text x="320" y="203">User Research</text>
+
+      <rect x="288" y="222" width="182" height="32" rx="9" fill="#FFFFFF" fill-opacity="0.04"/>
+      <circle cx="305" cy="238" r="6" fill="#22C55E"/>
+      <text x="320" y="243">DB Migration</text>
+    </g>
+  </g>
+</svg>

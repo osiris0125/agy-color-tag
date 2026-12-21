@@ -3,6 +3,7 @@
   "displayName": "AGY Color Tag",
   "description": "Zero-invasion color emoji prefix tagger for Google Antigravity sidebar conversations. Groups conversations by project using the official ConversationService HTTP API, with dry-run preview, automatic backups, and one-command revert.",
   "version": "1.0.0",
+  "logo": "assets/logo.svg",
   "author": {
     "name": "osiris0125"
   },

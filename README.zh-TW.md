@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/banner.svg" alt="agy-color-tag banner" width="100%" />
+</p>
+
 # agy-color-tag（繁體中文說明）
 
 **零侵入的 Google Antigravity 側邊欄對話自動色點分類工具。**
