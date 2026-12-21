@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="agy-color-tag banner" width="100%" />
+  <img src="./assets/banner.zh-TW.svg" alt="agy-color-tag 繁體中文橫幅" width="100%" />
 </p>
 
 # agy-color-tag（繁體中文說明）
